@@ -6,10 +6,12 @@ class Controller:
         self._model = model
 
     def handle_crea_grafo(self, e):
-        pass
+        self._model.get_luoghi()
 
     def handle_visita_ampiezza(self, e):
-        pass
+        # devo ottenere i nodi del grafo, gli chiedo al model che gli chiede al database
+        for luogo in self._model._luoghi:
+            print(luogo)
 
     def handle_visita_profondita(self, e):
         pass
